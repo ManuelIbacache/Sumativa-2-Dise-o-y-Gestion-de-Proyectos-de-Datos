@@ -11,14 +11,23 @@ La empresa mayorista planifica stock, despachos y promociones según el canal re
 
 ## Estructura
 ```
-caso2_mayoristas/
+## Estructura
+```
+Sumativa-2-Dise-o-y-Gestion-de-Proyectos-de-Datos/
 ├── data/
 │   ├── raw/          # datos originales (no se modifican)
 │   └── processed/    # datos limpios y transformados
-├── notebooks/        # 01_limpieza_y_eda.ipynb
 ├── reports/figures/  # gráficos generados por el notebook
 ├── docs/             # diccionario de datos y bitácora de cambios
+├── Limpieza y eda.ipynb
+├── .gitignore
 └── README.md
+```
+
+## Cómo reproducir
+1. Instalar: `pip install pandas numpy matplotlib scikit-learn jupyter`
+2. Abrir `Limpieza y eda.ipynb` desde la carpeta principal y ejecutar todas las celdas en orden.
+3. Se regeneran `data/processed/` y `reports/figures/`.
 ```
 
 ## Cómo reproducir
