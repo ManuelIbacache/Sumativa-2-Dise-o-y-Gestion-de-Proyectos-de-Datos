@@ -11,8 +11,6 @@ La empresa mayorista planifica stock, despachos y promociones según el canal re
 
 ## Estructura
 ```
-## Estructura
-```
 Sumativa-2-Dise-o-y-Gestion-de-Proyectos-de-Datos/
 ├── data/
 │   ├── raw/          # datos originales (no se modifican)
@@ -27,10 +25,4 @@ Sumativa-2-Dise-o-y-Gestion-de-Proyectos-de-Datos/
 ## Cómo reproducir
 1. Instalar: `pip install pandas numpy matplotlib scikit-learn jupyter`
 2. Abrir `Limpieza y eda.ipynb` desde la carpeta principal y ejecutar todas las celdas en orden.
-3. Se regeneran `data/processed/` y `reports/figures/`.
-```
-
-## Cómo reproducir
-1. Instalar: `pip install pandas numpy matplotlib scikit-learn jupyter`
-2. Abrir `notebooks/01_limpieza_y_eda.ipynb` y ejecutar todas las celdas en orden.
 3. Se regeneran `data/processed/` y `reports/figures/`.
